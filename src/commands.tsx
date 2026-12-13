@@ -74,6 +74,8 @@ export default function Command() {
               icon={Icon.Terminal}
               title={savedCommand.name}
               subtitle={lines[0]}
+              // Raycast's search only matches the title and keywords, so index the command text too.
+              keywords={[...lines, ...savedCommand.command.split(/\s+/)]}
               accessories={lines.length > 1 ? [{ text: `${lines.length} lines` }] : []}
               actions={
                 <ActionPanel>
