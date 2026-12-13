@@ -1,6 +1,6 @@
 # Terminal Commands
 
-Raycast extension to save your own commands and run them in Terminal. The **My Commands** command shows the list (starting with a `ping 8.8.8.8` example); press Enter to run one, `⌘N` to create a new one with a name and a command (multiline commands are supported), `⌘E` to edit it or `⌃X` to delete it.
+Raycast extension to save your own commands and run them in Terminal. The **My Commands** command shows the list (starting with a `ping 8.8.8.8` example); type to filter them by name or command text, press Enter to run one, `⌘N` to create a new one with a name and a command (multiline commands are supported), `⌘E` to edit it or `⌃X` to delete it.
 
 ## Quicklinks
 
